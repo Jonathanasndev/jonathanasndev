@@ -10,7 +10,7 @@ Gosto de transformar ideias em projetos funcionais usando **HTML, CSS, JavaScrip
 
 ## 🚀 Sobre mim
 - 🎯 Foco atual: Desenvolvimento front-end e automações com Python.
-- 📚 Em breve iniciando **Análise e Desenvolvimento de Sistemas**.
+- 📚 Cursando: **Análise e Desenvolvimento de Sistemas no IFMG Ribeirão das Neves**.
 - 🛠️ Experiência com liderança de equipe e otimização de processos administrativos.
 - 📷 Fundador da **Sexto Frame**, produtora de conteúdo visual e sites.
 
