@@ -25,8 +25,8 @@ Gosto de transformar ideias em projetos funcionais usando **HTML, CSS, JavaScrip
 ---
 
 ## 📌 Projetos em destaque
-- **[To-Do List Web App](https://github.com/jonathanasndev)**  
-  Lista de tarefas com modo escuro, status e datas de conclusão.
+- **[MovieFinder]([https://github.com/jonathanasndev](https://jonathanasndev.github.io/MovieFinder/))**  
+  Projeto que utiliza API IMDB para obter informações sobre filmes e séries.
   
 - **YouTube Video Summarizer Bot**  
   Bot em Python que baixa áudio do YouTube, transcreve com Whisper e resume com GPT.
